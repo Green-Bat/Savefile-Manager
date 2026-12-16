@@ -28,7 +28,7 @@ import Helpers
 
 
 class SavefileManager:
-    VERSION = "v2.8.1"
+    VERSION = "v2.8.2"
 
     def __init__(self, root: Tk):
         self.fileCount = 0
