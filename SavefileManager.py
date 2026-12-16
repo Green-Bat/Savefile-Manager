@@ -865,13 +865,6 @@ class SavefileManager:
 
 
 def main():
-    import ctypes, sys
-
-    if not ctypes.windll.shell32.IsUserAnAdmin():
-        ctypes.windll.shell32.ShellExecuteW(
-            None, "runas", sys.executable, " ".join(sys.argv), None, 1
-        )
-        sys.exit()
 
     import requests, requests.exceptions, webbrowser
     from packaging import version

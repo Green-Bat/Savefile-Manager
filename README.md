@@ -37,7 +37,7 @@ A program to help manage savefiles (backup/replace), originally made for the Bat
 - ## Rename
     Allows you to rename files/folders
 - ## Delete
-    Delete a file/folder, the program will creat a backup copy of any deleted file/folder under in the config folder under /backups/Deleted
+    Delete a file/folder, the program will create a backup copy of any deleted file/folder under in the config folder under /backups/Deleted
 - ## Create folder
     Allows you to create a new folder
 ---
